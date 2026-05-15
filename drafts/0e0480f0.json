@@ -1,0 +1,25 @@
+{
+  "draft_id": "0e0480f0",
+  "doc_ids": [
+    "e8fc7bf1"
+  ],
+  "draft_type": "case_fact_summary",
+  "content": "**Case Fact Summary**\n\n**1. Document Overview**\n\n- **Document Type**: [Evidence 1] (contract) and [Evidence 2] (Complaint for Breach of Contract and Damages)\n- **Parties**:\n  - Plaintiff: DataSecure Corp (a Delaware corporation) and DataSecure Corp is a technology company incorporated in Delaware [Evidence 2]\n  - Defendant: Alpha Networks Ltd [Evidence 2]\n- **Jurisdiction**: The State of California, Los Angeles County [Evidence 1]\n\n**2. Key Facts & Timeline**\n\n- **Service Level Agreement (SLA)**: The parties entered into an SLA on January 10, 2024 [Evidence 2], agreeing Defendant would provide 99.9% uptime for Plaintiff systems [Evidence 1 and Evidence 2]\n- **Uptime Breach**: Defendant failed to meet the agreed uptime between February 1 and February 28, 2024, resulting in 47 hours of unplanned downtime [Evidence 1]\n- **Date of Filing**: March 15, 2024 [Evidence 2]\n\n**3. Legal Issues Identified**\n\n- **Breach of Contract**: Plaintiff DataSecure Corp alleges Defendant Alpha Networks Ltd breached the Service Level Agreement by failing to provide 99.9% uptime [Evidence 1 and Evidence 2]\n- **Damages**: Plaintiff seeks compensatory damages and attorney fees [Evidence 1]\n\n**4. Monetary Amounts / Damages (if any)**\n\n- **Damages Claimed**: $327,500 (includes $285,000 in lost revenue and $42,500 in remediation costs) [Evidence 1]\n- **Additional Claims**: Not found in provided documents\n\n**5. Missing or Unclear Information**\n\n- **Defendant's Counterclaim**: Not found in provided documents\n- **Exact Nature of the Technology Services**: Not found in provided documents",
+  "evidence": [
+    {
+      "chunk_id": "5223a1dc",
+      "doc_id": "e8fc7bf1",
+      "text": "Defendant agreed to provide 99.9% uptime for Plaintiff systems.\n\nBetween February 1 and February 28, 2024, Defendant failed to meet the\nagreed uptime, resulting in 47 hours of unplanned downtime.\n\nAs a direct result of Defendant's breach, Plaintiff suffered damages of\n$285,000 in lost revenue and $42,500 in remediation costs.\n\nRELIEF SOUGHT:\nPlaintiff seeks compensatory damages of $327,500 plus attorney fees.\n\nJurisdiction: State of California, Los Angeles County",
+      "page_num": null,
+      "score": 0.8905
+    },
+    {
+      "chunk_id": "24b26887",
+      "doc_id": "e8fc7bf1",
+      "text": "SUPERIOR COURT OF THE STATE OF CALIFORNIA\nCounty of Los Angeles\n\nCase No: BC-2024-118934\n\nBETWEEN:\nPLAINTIFF: DataSecure Corp, a Delaware corporation\nDEFENDANT: Alpha Networks Ltd\n\nCOMPLAINT FOR BREACH OF CONTRACT AND DAMAGES\n\nFiled: March 15, 2024\n\nPARTIES:\n1. Plaintiff DataSecure Corp is a technology company incorporated in Delaware.\n2. Defendant Alpha Networks Ltd is a network infrastructure provider.\n\nFACTS:\nOn January 10, 2024, the parties entered into a Service Level Agreement\nunder which Defendant agreed to provide 99.9% uptime for Plaintiff systems.\n\nBetween February 1 and February 28,",
+      "page_num": null,
+      "score": 0.8609
+    }
+  ],
+  "created_at": "2026-05-15T06:26:13.170672"
+}

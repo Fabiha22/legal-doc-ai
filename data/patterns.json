@@ -1,0 +1,10 @@
+[
+  {
+    "pattern_id": "4744dc5a",
+    "instruction": "When incorporating AI-generated legal drafts, ensure that the reviewing attorney's edits and comments are prominently displayed with a clear header or footer to distinguish their input from the original draft. This can be achieved by adding \"[Reviewed by Senior Associate]\" as a consistent header in all edited documents.",
+    "source_edit_ids": [
+      "f85f9496"
+    ],
+    "created_at": "2026-05-15T06:26:17.427645"
+  }
+]

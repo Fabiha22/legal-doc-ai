@@ -1,0 +1,31 @@
+SUPERIOR COURT OF THE STATE OF CALIFORNIA
+County of Los Angeles
+
+Case No: BC-2024-118934
+
+BETWEEN:
+PLAINTIFF: DataSecure Corp, a Delaware corporation
+DEFENDANT: Alpha Networks Ltd
+
+COMPLAINT FOR BREACH OF CONTRACT AND DAMAGES
+
+Filed: March 15, 2024
+
+PARTIES:
+1. Plaintiff DataSecure Corp is a technology company incorporated in Delaware.
+2. Defendant Alpha Networks Ltd is a network infrastructure provider.
+
+FACTS:
+On January 10, 2024, the parties entered into a Service Level Agreement
+under which Defendant agreed to provide 99.9% uptime for Plaintiff systems.
+
+Between February 1 and February 28, 2024, Defendant failed to meet the
+agreed uptime, resulting in 47 hours of unplanned downtime.
+
+As a direct result of Defendant's breach, Plaintiff suffered damages of
+$285,000 in lost revenue and $42,500 in remediation costs.
+
+RELIEF SOUGHT:
+Plaintiff seeks compensatory damages of $327,500 plus attorney fees.
+
+Jurisdiction: State of California, Los Angeles County
